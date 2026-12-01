@@ -13,6 +13,7 @@
 - [终端与配置](#终端与配置)
 - [文档、写作与规范](#文档写作与规范)
 - [学习指南与职业发展](#学习指南与职业发展)
+- [健康与生活](#健康与生活)
 - [笔记与速查表](#笔记与速查表)
 - [资源集与 Awesome](#资源集与-awesome)
 - [答案](#答案)
@@ -68,6 +69,7 @@ https://github.com/zhaoolee/ChromeAppHeroes
 - [git-flight-rules](https://github.com/k88hudson/git-flight-rules)：Git 飞行规则，常见 Git 问题及处理办法。
 - [linux-command](https://github.com/jaywcjlove/linux-command)：Linux 命令大全搜索工具，内容包含 Linux 命令手册、详解、学习、搜集。
 - [git-tips](https://github.com/521xueweihan/git-tips)：Git 的奇技淫巧。
+- [useful-scripts](https://github.com/oldratlee/useful-scripts)：日常开发排障与效率提升的实用脚本合集，含 show-busy-java-threads（定位 Java 忙线程）、各类 git 小工具与 shell 脚本。
 - [vim-galore-zh_cn](https://github.com/wsdjeg/vim-galore-zh_cn)：Vim 学习指南中文版。
 - [sshfs](https://github.com/libfuse/sshfs)：通过 SSH 挂载远程文件系统的网络文件系统客户端。
   - 用法：`sshfs user@10.1.1.1:/home/test1/ /home/test2`
@@ -116,6 +118,12 @@ https://github.com/zhaoolee/ChromeAppHeroes
 - [How-to-run](https://github.com/lidangzzz/How-to-run)：立党零基础转码笔记，可看可不看。
 - [how-to-read-source-code](https://github.com/freedombird9/how-to-read-source-code/tree/master)：怎样阅读源代码。
 - [enchiridion-zh](https://github.com/goocarlos/enchiridion-zh)：爱比克泰德《手册》中文翻译，开源、免费，兼顾忠实原文与现代汉语可读性。
+
+## 健康与生活
+
+- [HowToLiveLonger](https://github.com/geekan/HowToLiveLonger)：程序员的延寿指南，把饮食、运动、睡眠与日常习惯的研究结论整理成量化建议，附原始文献出处，支持 8 种语言在线阅读。
+- [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)：《高性价比人生指南》，772 条建议覆盖长寿防病、急救、省钱理财、法律红线、医保社保、恋爱婚育、创业与平台合规等，每条标注成本、收益、证据等级与原始出处。
+- [HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization)：把人体当作一套系统来优化的个人指南，整理睡眠、运动、饮食、用眼、专注力等健康与精力管理的实践与原理。
 
 ## 笔记与速查表
 
