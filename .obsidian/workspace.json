@@ -205,12 +205,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-05.md",
+                "file": "Y3-云旅游.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-05"
+              "title": "Y3-云旅游"
             }
           },
           {
@@ -557,7 +557,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2026-12-05.md",
+                "file": "Y3-云旅游.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -606,15 +606,19 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "316a29c2fe439606",
+  "active": "3845a5dc2c4ab901",
   "lastOpenFiles": [
-    "沟通技巧.md",
+    "copilot/copilot-conversations/agent__城亚丁_丽江_香格里拉_丽江古城_虎跳峡_普达措_颂赞林@20261206_000717.md",
+    "心愿单和拔草.md",
+    "2026-12-06.md",
+    "2026-11-26.md",
     "2026-12-05.md",
     "2026-12-01.md",
+    "Y3-云旅游.md",
     "Y4-书评.md",
+    "沟通技巧.md",
     "Y4-公开课.md",
     "常用配置.md",
-    "2026-11-26.md",
     "Y2-收藏的文章.md",
     "Y1-自我教育和再教育.md",
     "Y1-健康运动.md",
@@ -630,10 +634,6 @@
     "2026-07-25.md",
     "2026-10-09.md",
     "2026-10-11.md",
-    "2026-10-13.md",
-    "2026-11-02.md",
-    "Y4-GitHub仓库.md",
-    "Y3-云旅游.md",
     "copilot/copilot-conversations",
     "copilot/skills/obsidian-cli/LICENSE",
     "copilot/skills/obsidian-cli",

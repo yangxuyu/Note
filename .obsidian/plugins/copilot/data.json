@@ -497,12 +497,32 @@
       },
       "configuredModelId": "5eadd55f-52b9-4af1-974d-34f1b042816d",
       "configuredAt": 1795704493794
+    },
+    {
+      "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "93f517cb-0026-4941-98d6-3f78056ada01",
+      "configuredAt": 1796486685942
+    },
+    {
+      "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "opencode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "ee0b91ba-6bd5-4e19-a10b-81c6b2d32f3f",
+      "configuredAt": 1796486685951
     }
   ],
   "backends": {
     "opencode": {
       "enabledModels": [
-        "7582dd9d-8619-4f32-9db6-994994bb09c0"
+        "7582dd9d-8619-4f32-9db6-994994bb09c0",
+        "737a6f6b-a9f5-4f85-92d9-b54624f4a2e8",
+        "7f440b43-4645-4cd2-b43c-3a8405181edc"
       ]
     }
   },
