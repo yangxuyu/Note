@@ -205,152 +205,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Y4-书评.md",
+                "file": "2026-12-11.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Y4-书评"
-            }
-          },
-          {
-            "id": "f5f0c6b48baa36da",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "归档/How To Speak.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How To Speak"
-            }
-          },
-          {
-            "id": "57d3ebb67be521e6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "YouTuber推荐.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "YouTuber推荐"
-            }
-          },
-          {
-            "id": "66c8ff140e6e60b1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "归档/收藏的文章.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "收藏的文章"
-            }
-          },
-          {
-            "id": "57ce6602ef16ecfb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "YouTuber推荐.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "YouTuber推荐"
-            }
-          },
-          {
-            "id": "0faf94b711f01f06",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "面相学.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "面相学"
-            }
-          },
-          {
-            "id": "398ff95bbd98867f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "日麻.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "日麻"
-            }
-          },
-          {
-            "id": "ec03bcea7672f73e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Y3-书评.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Y3-书评"
-            }
-          },
-          {
-            "id": "684a3678f089e4e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Y1-收藏的文章.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Y1-收藏的文章"
-            }
-          },
-          {
-            "id": "0b1cc8d875da01ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Y1-收藏的文章.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Y1-收藏的文章"
-            }
-          },
-          {
-            "id": "d8fcfabea63a7762",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Y4-程序员练级攻略.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Y4-程序员练级攻略"
+              "title": "2026-12-11"
             }
           },
           {
@@ -509,7 +369,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Y4-公开课.md",
+                "file": "Y3-云旅游.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -608,15 +468,19 @@
   },
   "active": "316a29c2fe439606",
   "lastOpenFiles": [
+    "Y3-云旅游.md",
+    "2026-12-11.md",
+    "Y4-GitHub仓库.md",
+    "Y4-书评.md",
     "Y4-公开课.md",
+    "归档/知乎.md",
+    "归档/How To Speak.md",
     "Y2-收藏的文章.md",
     "copilot/copilot-conversations/agent__httpsskywind.meblogarchives1259@20261207_230354.md",
     "2026-12-07.md",
-    "Y4-书评.md",
     "摘抄.md",
     "Y1-自我教育和再教育.md",
     "Y6-Uper推荐.md",
-    "Y3-云旅游.md",
     "心愿单和拔草.md",
     "copilot/copilot-conversations/agent__httpsskywind.meblogarchives2488_放到合适的位置_并且总结@20261206_230513.md",
     "2025-08-11.md",
@@ -630,10 +494,6 @@
     "沟通技巧.md",
     "常用配置.md",
     "Y1-健康运动.md",
-    "Y1-好问题和坏问题.md",
-    "2026-06-11.md",
-    "2026-06-12.md",
-    "2026-06-21.md",
     "copilot/copilot-conversations",
     "copilot/skills/obsidian-cli/LICENSE",
     "copilot/skills/obsidian-cli",

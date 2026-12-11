@@ -18,14 +18,6 @@
 - [资源集与 Awesome](#资源集与-awesome)
 - [答案](#答案)
 
-https://github.com/clxering/Effective-Java-3rd-edition-Chinese-English-bilingual
-Effective-Java 的中文版，这个就是 Java 的规范，我觉得还是写了很多 Java 以后才会有感觉，早看脑子里只能有个印象，记个大概。
-
-https://github.com/zhaoolee/ChromeAppHeroes
-其实这上面推荐的谷歌插件不一定是最好的最全的，但是它是我能找到的最好一个参考，在这个基础上进行改善，听舒服的。
-
-
-
 ## 公开课与视频
 
 - [计算机科学速成课](https://github.com/1c7/crash-course-computer-science-chinese)：科普性质视频，适合非专业人士了解计算机历史和计算机专业名词。
@@ -45,6 +37,9 @@ https://github.com/zhaoolee/ChromeAppHeroes
 - [self-consistent-coder](https://github.com/zhangchenchen/self-consistent-coder)：《自洽的程序员》，关于程序员如何管理情绪和职业心态。
 - [time-as-a-friend](https://github.com/xiaolai/time-as-a-friend/tree/master)：李笑来《把时间当作朋友》开源版。
 - [grammar-club](https://github.com/llwslc/grammar-club)：《语法俱乐部》- 旋元佑，英语语法书。
+- [Game-Programming-Patterns-CN](https://github.com/tkchu/Game-Programming-Patterns-CN)：《游戏编程模式》中文翻译版，Bob Nystrom 原著（他在 EA 写了八年游戏），讲游戏开发里那些绕不开的模式——命令、观察者、组件、对象池、数据局部性等，重点是解耦和性能，不是教你写引擎。英文原版和源码（[munificent/game-programming-patterns](https://github.com/munificent/game-programming-patterns)）都是免费开源的。
+  - 1.8k 星、277 fork，仓库 2026 年 8 月已被作者归档，变成只读，但内容还在；在线阅读站 [gpp.tkchu.me](https://gpp.tkchu.me) 仍可正常访问，比翻仓库里的 Markdown 舒服。
+  - 译本是自己翻译 + 校对 + 把图片和代码注释都汉化过的，质量比机翻强不少；适合已经会一门语言、想从“能写”往“能做游戏”过渡的时候看。
 
 ## 编程语言与框架
 
