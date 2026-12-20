@@ -474,15 +474,6 @@
     {
       "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
       "info": {
-        "id": "opencode/tidepool-alpha-free",
-        "displayName": "opencode/Tidepool Alpha Free"
-      },
-      "configuredModelId": "5eadd55f-52b9-4af1-974d-34f1b042816d",
-      "configuredAt": 1795704493794
-    },
-    {
-      "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
-      "info": {
         "id": "opencode/subq-savant-1.4-free",
         "displayName": "opencode/SubQ Savant 1.4 Free"
       },
