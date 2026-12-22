@@ -113,6 +113,9 @@
 - [How-to-run](https://github.com/lidangzzz/How-to-run)：立党零基础转码笔记，可看可不看。
 - [how-to-read-source-code](https://github.com/freedombird9/how-to-read-source-code/tree/master)：怎样阅读源代码。
 - [enchiridion-zh](https://github.com/goocarlos/enchiridion-zh)：爱比克泰德《手册》中文翻译，开源、免费，兼顾忠实原文与现代汉语可读性。
+- [HowToGetAlong](https://github.com/kkk-bot/HowToGetAlong)：《人情世故指南》，面向大学生和初入职场者，讲清课堂里不教的人情世故和沟通技巧——合作、求助、拒绝、金钱、饭局、冲突、求职离职这些场景怎么说、怎么做，每条都写清判断关键、示例表达、可能效果和代价。10 章 77 条，2.5k 星。
+  - 在线检索页 [kkk-bot.github.io/HowToGetAlong](https://kkk-bot.github.io/HowToGetAlong/) 可以按关键词、条号（比如 `5.7`）或「怎么送礼」这类说法查，也有连续阅读版和免费 PDF；仓库里还带一份给 AI 用的 Skill（`social-situations-guide`），装上后能让 AI 按指南回答具体场景。
+  - 定位是经验建议，没经过逐条研究验证；自定义许可，只允许个人非商业阅读学习，转载或收录到小程序/网站要先通过 Issues 取得作者书面同意。
 
 ## 健康与生活
 
