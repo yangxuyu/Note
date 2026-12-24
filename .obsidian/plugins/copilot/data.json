@@ -474,15 +474,6 @@
     {
       "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
       "info": {
-        "id": "opencode/subq-savant-1.4-free",
-        "displayName": "opencode/SubQ Savant 1.4 Free"
-      },
-      "configuredModelId": "93f517cb-0026-4941-98d6-3f78056ada01",
-      "configuredAt": 1796486685942
-    },
-    {
-      "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
-      "info": {
         "id": "opencode/muse-ember-1.1-free",
         "displayName": "opencode/Muse Ember 1.1 Free"
       },
