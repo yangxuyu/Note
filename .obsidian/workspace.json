@@ -205,12 +205,27 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Y3-云旅游.md",
+                "file": "2026-12-27.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Y3-云旅游"
+              "title": "2026-12-27"
+            }
+          },
+          {
+            "id": "6793a2468f196131",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.16.2"
             }
           },
           {
@@ -284,7 +299,7 @@
             }
           }
         ],
-        "currentTab": 14
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -466,11 +481,12 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "316a29c2fe439606",
+  "active": "6793a2468f196131",
   "lastOpenFiles": [
+    "Y3-云旅游.md",
+    "2026-12-27.md",
     "Y2-收藏的文章.md",
     "Y4-GitHub仓库.md",
-    "Y3-云旅游.md",
     "_desc_map.json",
     "_tmp_desc.ps1",
     "Y4-书评.md",

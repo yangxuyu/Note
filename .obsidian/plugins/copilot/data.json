@@ -317,7 +317,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": "4.1.1",
-  "lastShownStartupVersion": "4.1.2",
+  "lastShownStartupVersion": "4.2.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -466,7 +466,7 @@
       "providerId": "fa7c9197-b617-485f-b658-341b107f2727",
       "info": {
         "id": "opencode/hy4-flash-free",
-        "displayName": "opencode/Hy4 flash Free"
+        "displayName": "opencode/Hy4.1 flash Free"
       },
       "configuredModelId": "b70b2d85-4e66-45a1-9921-b420ac51810c",
       "configuredAt": 1795704493793
