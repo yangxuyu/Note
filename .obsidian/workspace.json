@@ -220,12 +220,17 @@
             "id": "6793a2468f196131",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.16.2"
+                "file": "2026-12-28.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.16.2"
+              "icon": "lucide-file",
+              "title": "2026-12-28"
             }
           },
           {
@@ -483,13 +488,20 @@
   },
   "active": "6793a2468f196131",
   "lastOpenFiles": [
+    "Y5-游戏开发练级.md",
+    "2026-12-28.md",
+    "Y4-书评.md",
+    "Y2-收藏的文章.md",
+    "outputs/zhihu.html",
+    "outputs/zhihu_answer.json",
+    "outputs/zhihu_tmp.html",
+    "outputs",
+    "copilot/copilot-conversations/agent__httpswww.gcores.comvideos152725@20261227_043055.md",
     "Y3-云旅游.md",
     "2026-12-27.md",
-    "Y2-收藏的文章.md",
     "Y4-GitHub仓库.md",
     "_desc_map.json",
     "_tmp_desc.ps1",
-    "Y4-书评.md",
     "摘抄.md",
     "心愿单和拔草.md",
     "_tmp_fix_us2.ps1",
@@ -510,14 +522,7 @@
     "Y1-自我教育和再教育.md",
     "Y6-Uper推荐.md",
     "copilot/copilot-conversations/agent__httpsskywind.meblogarchives2488_放到合适的位置_并且总结@20261206_230513.md",
-    "2025-08-11.md",
-    "2025-07-23.md",
-    "2026-12-06.md",
     "copilot/copilot-conversations",
-    "copilot/skills/obsidian-cli/LICENSE",
-    "copilot/skills/obsidian-cli",
-    "copilot/skills/json-canvas/LICENSE",
-    "copilot/skills/json-canvas/references",
-    "copilot/skills/json-canvas"
+    "copilot/skills/obsidian-cli/LICENSE"
   ]
 }
