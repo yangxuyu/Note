@@ -222,7 +222,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-28.md",
+                "file": "Y1-好问题和坏问题.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -230,7 +230,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-28"
+              "title": "Y1-好问题和坏问题"
             }
           },
           {
@@ -488,8 +488,9 @@
   },
   "active": "6793a2468f196131",
   "lastOpenFiles": [
-    "Y5-游戏开发练级.md",
+    "2027-01-02.md",
     "2026-12-28.md",
+    "Y5-游戏开发练级.md",
     "Y4-书评.md",
     "Y2-收藏的文章.md",
     "outputs/zhihu.html",
@@ -521,8 +522,5 @@
     "2026-12-07.md",
     "Y1-自我教育和再教育.md",
     "Y6-Uper推荐.md",
-    "copilot/copilot-conversations/agent__httpsskywind.meblogarchives2488_放到合适的位置_并且总结@20261206_230513.md",
     "copilot/copilot-conversations",
-    "copilot/skills/obsidian-cli/LICENSE"
-  ]
-}
+    "copilot/skills
